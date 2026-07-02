@@ -43,7 +43,7 @@ export const profile: Profile = {
   email: "nithinb2004@gmail.com",
   github: "https://github.com/niththemyth",
   linkedin: "https://www.linkedin.com/in/nithinb2",
-  photo: "logos/nithin.jpg"
+  photo: "photo.jpg"
 };
 
 export const experience: ExperienceEntry[] = [
@@ -51,7 +51,7 @@ export const experience: ExperienceEntry[] = [
     role: "Digital Business Enablement Intern",
     company: "Philips-Medisize, a Molex company",
     companyLinkedIn: "https://www.linkedin.com/company/philips-medisize/",
-    logo: "logos/philips-medisize.png",
+    logo: "logos/philips-medisize.svg",
     location: "Hudson, WI",
     dates: "May 2026 – Present",
     bullets: []
@@ -60,7 +60,7 @@ export const experience: ExperienceEntry[] = [
     role: "Course Assistant, CS 417 (Virtual Reality)",
     company: "University of Illinois Urbana-Champaign",
     companyLinkedIn: "https://www.linkedin.com/school/university-of-illinois-urbana-champaign/",
-    logo: "logos/uiuc.png",
+    logo: "logos/uiuc.svg",
     location: "Champaign, IL",
     dates: "January 2026 – Present",
     bullets: [
@@ -72,7 +72,7 @@ export const experience: ExperienceEntry[] = [
     role: "Software Engineering Intern",
     company: "Pragmatrix",
     companyLinkedIn: "https://www.linkedin.com/company/pragmatrix",
-    logo: "logos/pragmatrix.png",
+    logo: "logos/pragmatrix.jpg",
     location: "Chicago, IL",
     dates: "May 2025 – October 2025",
     bullets: [
@@ -85,7 +85,7 @@ export const experience: ExperienceEntry[] = [
     role: "Software Engineering Intern",
     company: "Ensar Solutions Inc",
     companyLinkedIn: "https://www.linkedin.com/company/ensar-solutions-inc",
-    logo: "logos/ensar.png",
+    logo: "logos/ensar.jpg",
     location: "Naperville, IL",
     dates: "May 2024 – August 2024",
     bullets: [

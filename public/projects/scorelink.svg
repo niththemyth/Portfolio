@@ -1,0 +1,72 @@
+<svg viewBox="0 0 800 500" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Live scoreboard illustration for ScoreLink project">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#15151f"/>
+      <stop offset="100%" stop-color="#0d0d13"/>
+    </linearGradient>
+    <linearGradient id="panelGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1a1a26"/>
+      <stop offset="100%" stop-color="#131320"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bgGrad)"/>
+  <text x="40" y="52" font-family="SFMono-Regular, Menlo, monospace" font-size="20" fill="#9ca3af" letter-spacing="2">SCORELINK // LIVE</text>
+  <line x1="40" y1="66" x2="300" y2="66" stroke="#22d3ee" stroke-width="2" stroke-opacity="0.6"/>
+  <circle cx="720" cy="50" r="3" fill="#22d3ee"/>
+  <path d="M 706 50 A 14 14 0 0 1 734 50" fill="none" stroke="#22d3ee" stroke-width="3" stroke-opacity="0.90" stroke-linecap="round" transform="rotate(-90 720 50)"/>
+  <path d="M 696 50 A 24 24 0 0 1 744 50" fill="none" stroke="#22d3ee" stroke-width="3" stroke-opacity="0.65" stroke-linecap="round" transform="rotate(-90 720 50)"/>
+  <path d="M 686 50 A 34 34 0 0 1 754 50" fill="none" stroke="#22d3ee" stroke-width="3" stroke-opacity="0.40" stroke-linecap="round" transform="rotate(-90 720 50)"/>
+  <rect x="100" y="110" width="600" height="260" rx="18" fill="url(#panelGrad)" stroke="#22d3ee" stroke-opacity="0.3" stroke-width="1.5"/>
+  <circle cx="400.0" cy="200" r="6" fill="#22d3ee"/>
+  <circle cx="400.0" cy="270" r="6" fill="#22d3ee"/>
+  <g>
+    <rect x="164.8" y="150.0" width="50.4" height="9.6" rx="4.8" fill="#20202c" fill-opacity="0.5"/>
+    <rect x="164.8" y="199.2" width="50.4" height="9.6" rx="4.8" fill="#22d3ee" fill-opacity="1"/>
+    <rect x="164.8" y="248.4" width="50.4" height="9.6" rx="4.8" fill="#20202c" fill-opacity="0.5"/>
+    <rect x="160.0" y="154.8" width="9.6" height="44.4" rx="4.8" fill="#22d3ee" fill-opacity="1"/>
+    <rect x="210.4" y="154.8" width="9.6" height="44.4" rx="4.8" fill="#22d3ee" fill-opacity="1"/>
+    <rect x="160.0" y="208.8" width="9.6" height="44.4" rx="4.8" fill="#20202c" fill-opacity="0.5"/>
+    <rect x="210.4" y="208.8" width="9.6" height="44.4" rx="4.8" fill="#22d3ee" fill-opacity="1"/>
+  </g>
+  <g>
+    <rect x="242.8" y="150.0" width="50.4" height="9.6" rx="4.8" fill="#22d3ee" fill-opacity="1"/>
+    <rect x="242.8" y="199.2" width="50.4" height="9.6" rx="4.8" fill="#22d3ee" fill-opacity="1"/>
+    <rect x="242.8" y="248.4" width="50.4" height="9.6" rx="4.8" fill="#22d3ee" fill-opacity="1"/>
+    <rect x="238.0" y="154.8" width="9.6" height="44.4" rx="4.8" fill="#20202c" fill-opacity="0.5"/>
+    <rect x="288.4" y="154.8" width="9.6" height="44.4" rx="4.8" fill="#22d3ee" fill-opacity="1"/>
+    <rect x="238.0" y="208.8" width="9.6" height="44.4" rx="4.8" fill="#22d3ee" fill-opacity="1"/>
+    <rect x="288.4" y="208.8" width="9.6" height="44.4" rx="4.8" fill="#20202c" fill-opacity="0.5"/>
+  </g>
+  <g>
+    <rect x="506.8" y="150.0" width="50.4" height="9.6" rx="4.8" fill="#9ca3af" fill-opacity="1"/>
+    <rect x="506.8" y="199.2" width="50.4" height="9.6" rx="4.8" fill="#9ca3af" fill-opacity="1"/>
+    <rect x="506.8" y="248.4" width="50.4" height="9.6" rx="4.8" fill="#9ca3af" fill-opacity="1"/>
+    <rect x="502.0" y="154.8" width="9.6" height="44.4" rx="4.8" fill="#20202c" fill-opacity="0.5"/>
+    <rect x="552.4" y="154.8" width="9.6" height="44.4" rx="4.8" fill="#9ca3af" fill-opacity="1"/>
+    <rect x="502.0" y="208.8" width="9.6" height="44.4" rx="4.8" fill="#20202c" fill-opacity="0.5"/>
+    <rect x="552.4" y="208.8" width="9.6" height="44.4" rx="4.8" fill="#9ca3af" fill-opacity="1"/>
+  </g>
+  <g>
+    <rect x="584.8" y="150.0" width="50.4" height="9.6" rx="4.8" fill="#9ca3af" fill-opacity="1"/>
+    <rect x="584.8" y="199.2" width="50.4" height="9.6" rx="4.8" fill="#9ca3af" fill-opacity="1"/>
+    <rect x="584.8" y="248.4" width="50.4" height="9.6" rx="4.8" fill="#9ca3af" fill-opacity="1"/>
+    <rect x="580.0" y="154.8" width="9.6" height="44.4" rx="4.8" fill="#9ca3af" fill-opacity="1"/>
+    <rect x="630.4" y="154.8" width="9.6" height="44.4" rx="4.8" fill="#9ca3af" fill-opacity="1"/>
+    <rect x="580.0" y="208.8" width="9.6" height="44.4" rx="4.8" fill="#9ca3af" fill-opacity="1"/>
+    <rect x="630.4" y="208.8" width="9.6" height="44.4" rx="4.8" fill="#9ca3af" fill-opacity="1"/>
+  </g>
+  <text x="229.0" y="292.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#22d3ee" letter-spacing="3">HOME</text>
+  <text x="571.0" y="292.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#9ca3af" letter-spacing="3">GUEST</text>
+  <text x="400.0" y="346.0" text-anchor="middle" font-family="SFMono-Regular, Menlo, monospace" font-size="14" fill="#9ca3af" letter-spacing="2">Q4 · 02:14</text>
+  <circle cx="106.0" cy="420.0" r="3.5" fill="#22d3ee"/>
+  <text x="118.0" y="425.0" font-family="SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#9ca3af">DAKTRONICS RS-232</text>
+  <path d="M 226.0 416.0 L 242.0 416.0" stroke="#22d3ee" stroke-opacity="0.4" stroke-width="1.5" marker-end="none"/>
+  <circle cx="256.0" cy="420.0" r="3.5" fill="#22d3ee"/>
+  <text x="268.0" y="425.0" font-family="SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#9ca3af">MAX3232</text>
+  <path d="M 376.0 416.0 L 392.0 416.0" stroke="#22d3ee" stroke-opacity="0.4" stroke-width="1.5" marker-end="none"/>
+  <circle cx="406.0" cy="420.0" r="3.5" fill="#22d3ee"/>
+  <text x="418.0" y="425.0" font-family="SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#9ca3af">ARDUINO UNO R4 WIFI</text>
+  <path d="M 526.0 416.0 L 542.0 416.0" stroke="#22d3ee" stroke-opacity="0.4" stroke-width="1.5" marker-end="none"/>
+  <circle cx="556.0" cy="420.0" r="3.5" fill="#22d3ee"/>
+  <text x="568.0" y="425.0" font-family="SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#9ca3af">REACT WEB APP</text>
+</svg>
