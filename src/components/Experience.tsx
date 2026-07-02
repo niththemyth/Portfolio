@@ -17,6 +17,7 @@ export default function Experience() {
 
       <ol className="relative">
         {/* signal-trace timeline */}
+        {/* left-[6.5px] centers the 1px line under the 14px (h-3.5) dot: (14/2) - 0.5 */}
         <span
           className="absolute bottom-12 left-[6.5px] top-3 w-px bg-linear-to-b from-accent/60 via-accent/20 to-transparent"
           aria-hidden="true"

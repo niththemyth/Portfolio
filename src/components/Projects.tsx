@@ -57,21 +57,29 @@ function ProjectCard({ project }: { project: Project }) {
 
         <p className="mt-4 text-[15px] leading-relaxed text-body">{project.description}</p>
 
-        <ul className="mt-3 space-y-2 text-sm leading-relaxed text-muted">
-          {project.bullets.map((bullet) => (
-            <li key={bullet} className="flex gap-3">
-              <span
-                className="mt-[8px] h-1 w-1 shrink-0 rounded-full bg-accent/60"
-                aria-hidden="true"
-              />
-              {bullet}
-            </li>
-          ))}
-        </ul>
+        {project.bullets.length > 0 && (
+          <ul className="mt-3 space-y-2 text-sm leading-relaxed text-muted">
+            {project.bullets.map((bullet) => (
+              <li key={bullet} className="flex gap-3">
+                <span
+                  className="mt-[8px] h-1 w-1 shrink-0 rounded-full bg-accent/60"
+                  aria-hidden="true"
+                />
+                {bullet}
+              </li>
+            ))}
+          </ul>
+        )}
 
         <div className="mt-auto flex flex-wrap gap-3 pt-6">
           {projectLinks(project).map((link) => (
-            <a key={link.url} href={link.url} target="_blank" rel="noreferrer" className={footerLink}>
+            <a
+              key={`${link.label}-${link.url}`}
+              href={link.url}
+              target="_blank"
+              rel="noreferrer"
+              className={footerLink}
+            >
               {link.label}
             </a>
           ))}
