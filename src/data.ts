@@ -5,7 +5,6 @@ export interface Profile {
   email: string;
   github: string;
   linkedin: string;
-  photo: string;
 }
 
 export interface ExperienceEntry {
@@ -42,8 +41,7 @@ export const profile: Profile = {
   location: "Naperville, IL",
   email: "nithinb2004@gmail.com",
   github: "https://github.com/niththemyth",
-  linkedin: "https://www.linkedin.com/in/nithinb2",
-  photo: "photo.jpg"
+  linkedin: "https://www.linkedin.com/in/nithinb2"
 };
 
 export const experience: ExperienceEntry[] = [
